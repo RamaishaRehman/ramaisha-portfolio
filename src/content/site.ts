@@ -169,6 +169,13 @@ export const projects: Project[] = [
     media: [
       {
         type: "image",
+        src: "/images/social-media-post-automation-card.jpg",
+        width: 1672,
+        height: 1115,
+        alt: "Social Media Post Automation: a robot at a laptop publishing to LinkedIn, Instagram, X and YouTube, with auto posting at the best time across multiple platforms. Plan, create, schedule, grow. Save time, boost engagement, automate workflow, grow your brand",
+      },
+      {
+        type: "image",
         src: "/images/social-media-post-automation-n8n.jpg",
         width: 1890,
         height: 769,
@@ -186,10 +193,10 @@ export const projects: Project[] = [
     media: [
       {
         type: "image",
-        src: "/images/ai-applicant-tracking-system.jpg",
-        width: 1024,
-        height: 680,
-        alt: "AI Applicant Tracking System case study cover: AI processing, resume screening and analytics icons",
+        src: "/images/ai-applicant-tracking-system-card.jpg",
+        width: 1672,
+        height: 1115,
+        alt: "AI Applicant Tracking System: a robot screening candidates marked shortlisted, under review or rejected. Smarter hiring, faster results. Automated screening, smart ranking, find the best talent, streamline recruitment",
       },
     ],
     year: "2025",
@@ -201,6 +208,13 @@ export const projects: Project[] = [
     tags: ["Bigin by Zoho", "CRM", "Workflow triggers", "KPI tracking"],
     accent: "violet",
     media: [
+      {
+        type: "image",
+        src: "/images/affiliate-crm-pipeline-card.jpg",
+        width: 1672,
+        height: 1115,
+        alt: "Affiliate CRM Pipeline: a funnel moving leads to contacts, affiliates, active and partners, feeding a CRM dashboard. Attract, track, nurture, convert. Track performance, automate follow-ups, boost conversions",
+      },
       {
         type: "image",
         src: "/images/affiliate-crm-kpi-map.png",
@@ -218,6 +232,13 @@ export const projects: Project[] = [
     tags: ["FastAPI", "Gemini", "Discord API", "Google Calendar"],
     accent: "lime",
     media: [
+      {
+        type: "image",
+        src: "/images/discord-meeting-scheduler-card.jpg",
+        width: 1672,
+        height: 1115,
+        alt: "Discord Meeting Scheduler: a robot takes a /schedule command, books the meeting on a calendar and posts the confirmation in Discord. Schedule, coordinate, confirm. Natural language scheduling, instant notifications, Google Meet integration",
+      },
       {
         type: "image",
         src: "/images/discord-meeting-scheduler.jpg",
